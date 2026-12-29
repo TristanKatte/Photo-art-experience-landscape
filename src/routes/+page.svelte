@@ -1,2 +1,20 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script lang="ts">
+	import HeroZoom from '#lib/components/organisms/HeroZoom.svelte';
+</script>
+
+<HeroZoom
+	background={{
+		src: '/images/hero-landscape-placeholder.jpg',
+		alt: '',
+		width: 2400,
+		height: 1600
+	}}
+	foreground={{
+		src: '/images/hero-lens-cutout.webp',
+		alt: 'Front view of a camera lens',
+		width: 1342,
+		height: 744
+	}}
+>
+	<h1>Your site title</h1>
+</HeroZoom>
