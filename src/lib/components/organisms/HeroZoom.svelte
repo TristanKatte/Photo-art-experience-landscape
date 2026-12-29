@@ -1,11 +1,3 @@
-<!--
-  src/lib/components/organisms/HeroZoom.svelte
-  Scroll-pinned hero: the foreground cutout zooms past the viewer in 3D while
-  the background eases in slowly, then the page continues.
-
-  Foreground should be a PNG/WebP/AVIF with transparency (rocks, tree line,
-  ridge) so the background shows through as it zooms past.
--->
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { Snippet } from 'svelte';
@@ -130,7 +122,8 @@
 		inset: 0;
 		z-index: 3;
 		display: grid;
-		place-items: center;
+		place-items: end center; /* below the lens, which ends at about 88% of the height */
+		padding: 0 1rem 4svh;
 		text-align: center;
 		color: #fff;
 		pointer-events: none;

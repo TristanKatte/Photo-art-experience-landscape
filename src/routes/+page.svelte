@@ -16,5 +16,5 @@
 		height: 744
 	}}
 >
-	<h1>Your site title</h1>
+	<h1>Photo Art Experience Landscapes</h1>
 </HeroZoom>
